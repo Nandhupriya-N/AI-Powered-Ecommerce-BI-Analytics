@@ -230,7 +230,6 @@ def run_all_tests():
         assert len(pdf_bytes) > 1000, "PDF bytes generation failed"
         assert pdf_bytes.startswith(b'%PDF-'), "Generated file does not have valid PDF magic bytes"
         print(f"      [Export Report Engine] Generated single all-inclusive PDF: {len(pdf_bytes):,} bytes - SUCCESS")
-
     print("\n[TEST 5] Testing Text NLP, Sentiment Classification & Emotion Engine...")
     test_texts = [
         ("The product arrived broken, late, and customer service was awful!", "Negative"),
@@ -278,7 +277,6 @@ def run_all_tests():
     d_ok, d_msg = delete_user("test_analyst")
     assert d_ok, f"Failed to delete test user: {d_msg}"
     print("  -> User creation, custom module provisioning, login/logout audit, and deletion - SUCCESS")
-
     print("\n" + "=" * 70)
     print("ALL 7 TEST PHASES PASSED WITH ZERO ERRORS!")
     print("ALL 7 DATASET SCENARIOS VERIFIED ACROSS ALL ACTIVE MODULES.")
